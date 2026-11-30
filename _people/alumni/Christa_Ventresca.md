@@ -1,7 +1,7 @@
 ---
 publish: true
 name: Christa Ventresca, M.S., Ph.D.
-title: Research Laboratory Tech Sr
+title: DHG PhD student (2020-2026), Research Laboratory Tech Sr (2026)
 picture: cventresca.jpg
 google-scholar: 
 CV:

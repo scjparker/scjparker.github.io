@@ -1,7 +1,7 @@
 ---
 publish: true
 name: Amanda Huber, Ph.D.
-title: Clinical Research Project Manager
+title: Research Area Specialist Lead
 picture: ahuber_2025.jpeg
 google-scholar: 
 CV:
